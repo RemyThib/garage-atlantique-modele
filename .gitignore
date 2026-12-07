@@ -1,0 +1,17 @@
+# Secrets : jamais dans le dépôt
+.env
+.env.*
+!.env.exemple
+
+# Journaux d'exécution (peuvent contenir des données personnelles)
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Systèmes
+.DS_Store
+Thumbs.db
